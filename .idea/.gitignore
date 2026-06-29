@@ -1,0 +1,28 @@
+# Default ignored files
+# IntelliJ
+.idea/
+*.iml
+out/
+
+# Maven
+target/
+dependency-reduced-pom.xml
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Test Output
+test-output/
+
+# Selenium / reports
+*.html
+
+# Misc
+*.class
+*.jar
+/shelf/
+/workspace.xml
